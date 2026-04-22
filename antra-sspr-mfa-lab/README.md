@@ -17,6 +17,7 @@ Demonstrate basic IAM controls in Microsoft Entra ID: create users, manage group
 ## Evidence (screenshots)
 - `sspr-targeting.png` (SSPR set to Selected + group targeted)
 - `group-membership.png` (IAM-Lab-Group showing test.user1 membership)
+- 'MFA-securitydefaults' (Shows MFA setup)
 
 ## Key takeaways
 - What I configured: Group-scoped SSPR + baseline MFA using Security Defaults.
